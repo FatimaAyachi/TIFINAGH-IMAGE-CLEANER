@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/raw/*
+data/01_grayscale/*
+data/02_denoising/*
+data/03_contrast/*
+data/04_binarization/*
+data/05_deskew/*
+data/06_cropping/*
+data/07_resizing/*
+data/08_normalization/*
+reports/*
